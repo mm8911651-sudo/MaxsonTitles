@@ -1,0 +1,145 @@
+# ==========================================================================
+#  MaxsonTitles — языковой файл: русский (ru)
+#  Выбор языка: параметр `language` в config.yml. Чтобы добавить свой язык,
+#  скопируйте этот файл в messages_<код>.yml и укажите <код> в config.yml.
+#  Цвета: &a &l и т.д., HEX: &#RRGGBB или <#RRGGBB>
+#  Плейсхолдеры указаны в {фигурных скобках}. Не переименовывайте ключи.
+# ==========================================================================
+
+# --------------------------------------------------------------------------
+#  Сообщения
+#  Плейсхолдеры: {player} {amount} {title} (внешний вид) {name} (название) {value}
+# --------------------------------------------------------------------------
+messages:
+  prefix: "&8[&6Титулы&8] &7"
+  no-permission: "&cУ вас нет прав на это действие."
+  player-only: "&cЭту команду может использовать только игрок."
+  player-not-found: "&cИгрок &f{player} &cне найден."
+  invalid-number: "&cНеверное число: &f{value}"
+  invalid-name: "&cНазвание титула может содержать только латиницу, цифры, _ и - (до 128 символов)."
+  reloaded: "&aКонфигурация перезагружена."
+
+  usage-create: "&cИспользование: &f/mtitles create <назв_титула> <внешний_вид>"
+  usage-delete: "&cИспользование: &f/mtitles delete <назв_титула>"
+  usage-tgive: "&cИспользование: &f/mtitles tgive <ник> <назв_титула>"
+  usage-ttake: "&cИспользование: &f/mtitles ttake <ник> <назв_титула>"
+  usage-tgiveall: "&cИспользование: &f/mtitles tgiveall <ник>"
+  usage-tremoveall: "&cИспользование: &f/mtitles tremoveall <ник>"
+
+  title-created: "&aТитул &f{name} &aсоздан. Внешний вид: &r{title}"
+  title-deleted: "&aТитул &f{name} &aудалён."
+  title-exists: "&cТитул &f{name} &cуже существует."
+  title-not-found: "&cТитул &f{name} &cне найден."
+
+  title-given: "&aИгроку &f{player} &aвыдан титул &r{title}"
+  title-received: "&aВы получили титул &r{title}"
+  title-already-has: "&cУ игрока &f{player} &cуже есть титул &r{title}"
+  title-taken: "&aУ игрока &f{player} &aзабран титул &r{title}"
+  title-lost: "&cУ вас забрали титул &r{title}"
+  title-not-owned: "&cУ игрока &f{player} &cнет титула &r{title}"
+
+  all-given: "&aИгроку &f{player} &aвыданы все титулы."
+  all-received: "&aВам выдали все титулы!"
+  all-taken: "&aУ игрока &f{player} &aзабраны все титулы."
+  all-lost: "&cУ вас забрали все титулы."
+
+  title-equipped: "&aВы надели титул &r{title}"
+  title-unequipped: "&aТитул снят."
+  title-locked: "&cТитул &r{title} &cвам недоступен."
+  no-active-title: "&cУ вас не надет ни один титул."
+
+  usage-talongive: "&cИспользование: &f/mtitles talongive <ник> <кол-во>"
+  usage-talonremove: "&cИспользование: &f/mtitles talonremove <ник> <кол-во>"
+  usage-taloninfo: "&cИспользование: &f/mtitles taloninfo <ник>"
+
+  talon-given: "&aИгроку &f{player} &aвыдано талонов: &f{amount} &7(баланс: &f{balance}&7)"
+  talon-received: "&aВы получили талонов на личный титул: &f{amount}"
+  talon-removed: "&aУ игрока &f{player} &aзабрано талонов: &f{amount} &7(баланс: &f{balance}&7)"
+  talon-lost: "&cУ вас забрали талонов: &f{amount}"
+  talon-info: "&7Талонов у игрока &f{player}&7: &f{amount}"
+
+  custom-disabled: "&cЛичные титулы сейчас отключены."
+  no-talons: "&cУ вас недостаточно талонов. Нужно: &f{cost}"
+  custom-created: "&aВаш личный титул создан: &r{title}"
+  custom-empty-text: "&cВведите текст титула."
+  custom-text-too-long: "&cСлишком длинный текст. Максимум: &f{max} &cсимволов."
+  custom-invalid-text: "&cТекст может содержать только русские и английские буквы, цифры, пробелы и эмодзи."
+  custom-first-color-required: "&cУкажите первый цвет в формате #RRGGBB."
+  custom-invalid-color: "&cНеверный цвет &f{value}&c. Используйте формат #RRGGBB."
+
+  help:
+    - "&8&m          &r &6MaxsonTitles &8&m          "
+    - "&e/mtitles menu &7— открыть меню"
+    - "&e/mtitles create <назв> <вид> &7— создать титул"
+    - "&e/mtitles delete <назв> &7— удалить титул"
+    - "&e/mtitles tgive <ник> <назв> &7— выдать титул"
+    - "&e/mtitles ttake <ник> <назв> &7— забрать титул"
+    - "&e/mtitles tgiveall <ник> &7— выдать все титулы"
+    - "&e/mtitles tremoveall <ник> &7— забрать все титулы"
+    - "&e/mtitles talongive <ник> <кол-во> &7— выдать талоны на личный титул"
+    - "&e/mtitles talonremove <ник> <кол-во> &7— забрать талоны"
+    - "&e/mtitles taloninfo <ник> &7— сколько талонов у игрока"
+    - "&e/mtitles reload &7— перезагрузить конфиг"
+
+# --------------------------------------------------------------------------
+#  Тексты меню (материалы и слоты — в config.yml)
+# --------------------------------------------------------------------------
+menus:
+  main:
+    title: "&8Система титулов"
+    titles-item:
+      name: "&6Мои титулы"
+      lore:
+        - "&7Просмотр и выбор ваших титулов"
+        - ""
+        - "&eНажмите, чтобы открыть"
+    custom-item:
+      name: "&dСвой титул"
+      lore:
+        - ""
+        - "&dНазвание и цвет"
+        - "&7До {max} символов: русские и английские"
+        - "&7буквы, цифры и эмодзи."
+        - "&7Градиент — до трёх цветов."
+        - ""
+        - "&dТалоны"
+        - "&7Стоимость: &f{cost} талон"
+        - "&7Ваш баланс: &f{balance}"
+        - ""
+        - "&dЛКМ &7· создать свой титул"
+  titles:
+    title: "&8Мои титулы &7({page}/{pages})"
+    title-item:
+      lore-owned:
+        - ""
+        - "&7Статус: &aДоступен"
+        - "&eНажмите, чтобы надеть"
+      lore-equipped:
+        - ""
+        - "&7Статус: &aНадет"
+        - "&eНажмите, чтобы снять"
+      lore-locked:
+        - ""
+        - "&7Статус: &cНедоступен"
+    prev-item:
+      name: "&eНазад &7({page}/{pages})"
+    next-item:
+      name: "&eВперёд &7({page}/{pages})"
+    back-item:
+      name: "&cНазад в меню"
+    remove-item:
+      name: "&cСнять титул"
+      lore:
+        - "&7Убирает надетый титул"
+  custom-dialog:
+    title: "&dЛичный титул"
+    body:
+      - "&fДо {max} символов: русские и английские буквы, цифры, пробелы и эмодзи. Для градиента укажите два или три цвета в формате #RRGGBB."
+      - "&dСтоимость: {cost} талон. У вас: {balance}"
+    text-label: "Текст титула"
+    color1-label: "Первый цвет"
+    color2-label: "Второй цвет · по желанию"
+    color3-label: "Третий цвет · по желанию"
+    smallcaps-label: "Малые заглавные (smallcaps)"
+    confirm-button: "&aСоздать"
+    cancel-button: "&cОтмена"

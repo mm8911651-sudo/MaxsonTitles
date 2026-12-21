@@ -1,0 +1,145 @@
+# ==========================================================================
+#  MaxsonTitles — language file: English (en)
+#  Pick the language with the `language` option in config.yml. To add your own
+#  language, copy this file to messages_<code>.yml and set <code> in config.yml.
+#  Colors: &a &l etc., HEX: &#RRGGBB or <#RRGGBB>
+#  Placeholders are written in {curly braces}. Do not rename the keys.
+# ==========================================================================
+
+# --------------------------------------------------------------------------
+#  Messages
+#  Placeholders: {player} {amount} {title} (appearance) {name} (title name) {value}
+# --------------------------------------------------------------------------
+messages:
+  prefix: "&8[&6Titles&8] &7"
+  no-permission: "&cYou don't have permission to do that."
+  player-only: "&cThis command can only be used by a player."
+  player-not-found: "&cPlayer &f{player} &cwas not found."
+  invalid-number: "&cInvalid number: &f{value}"
+  invalid-name: "&cA title name may only contain Latin letters, digits, _ and - (up to 128 characters)."
+  reloaded: "&aConfiguration reloaded."
+
+  usage-create: "&cUsage: &f/mtitles create <title_name> <appearance>"
+  usage-delete: "&cUsage: &f/mtitles delete <title_name>"
+  usage-tgive: "&cUsage: &f/mtitles tgive <player> <title_name>"
+  usage-ttake: "&cUsage: &f/mtitles ttake <player> <title_name>"
+  usage-tgiveall: "&cUsage: &f/mtitles tgiveall <player>"
+  usage-tremoveall: "&cUsage: &f/mtitles tremoveall <player>"
+
+  title-created: "&aTitle &f{name} &acreated. Appearance: &r{title}"
+  title-deleted: "&aTitle &f{name} &adeleted."
+  title-exists: "&cTitle &f{name} &calready exists."
+  title-not-found: "&cTitle &f{name} &cwas not found."
+
+  title-given: "&aPlayer &f{player} &awas given the title &r{title}"
+  title-received: "&aYou received the title &r{title}"
+  title-already-has: "&cPlayer &f{player} &calready has the title &r{title}"
+  title-taken: "&aThe title &r{title} &awas taken from &f{player}"
+  title-lost: "&cThe title &r{title} &cwas taken from you"
+  title-not-owned: "&cPlayer &f{player} &cdoesn't have the title &r{title}"
+
+  all-given: "&aPlayer &f{player} &awas given all titles."
+  all-received: "&aYou were given all titles!"
+  all-taken: "&aAll titles were taken from &f{player}&a."
+  all-lost: "&cAll your titles were taken away."
+
+  title-equipped: "&aYou equipped the title &r{title}"
+  title-unequipped: "&aTitle removed."
+  title-locked: "&cThe title &r{title} &cis not available to you."
+  no-active-title: "&cYou don't have a title equipped."
+
+  usage-talongive: "&cUsage: &f/mtitles talongive <player> <amount>"
+  usage-talonremove: "&cUsage: &f/mtitles talonremove <player> <amount>"
+  usage-taloninfo: "&cUsage: &f/mtitles taloninfo <player>"
+
+  talon-given: "&aGave &f{amount} &atalons to &f{player} &7(balance: &f{balance}&7)"
+  talon-received: "&aYou received custom title talons: &f{amount}"
+  talon-removed: "&aTook &f{amount} &atalons from &f{player} &7(balance: &f{balance}&7)"
+  talon-lost: "&cTalons taken from you: &f{amount}"
+  talon-info: "&7Talons of &f{player}&7: &f{amount}"
+
+  custom-disabled: "&cCustom titles are currently disabled."
+  no-talons: "&cYou don't have enough talons. Required: &f{cost}"
+  custom-created: "&aYour custom title was created: &r{title}"
+  custom-empty-text: "&cEnter the title text."
+  custom-text-too-long: "&cThe text is too long. Maximum: &f{max} &ccharacters."
+  custom-invalid-text: "&cThe text may only contain Russian and English letters, digits, spaces and emoji."
+  custom-first-color-required: "&cSpecify the first color in #RRGGBB format."
+  custom-invalid-color: "&cInvalid color &f{value}&c. Use the #RRGGBB format."
+
+  help:
+    - "&8&m          &r &6MaxsonTitles &8&m          "
+    - "&e/mtitles menu &7— open the menu"
+    - "&e/mtitles create <name> <look> &7— create a title"
+    - "&e/mtitles delete <name> &7— delete a title"
+    - "&e/mtitles tgive <player> <name> &7— give a title"
+    - "&e/mtitles ttake <player> <name> &7— take a title"
+    - "&e/mtitles tgiveall <player> &7— give all titles"
+    - "&e/mtitles tremoveall <player> &7— take all titles"
+    - "&e/mtitles talongive <player> <amount> &7— give custom title talons"
+    - "&e/mtitles talonremove <player> <amount> &7— take talons"
+    - "&e/mtitles taloninfo <player> &7— show a player's talon balance"
+    - "&e/mtitles reload &7— reload the config"
+
+# --------------------------------------------------------------------------
+#  Menu texts (materials and slots are in config.yml)
+# --------------------------------------------------------------------------
+menus:
+  main:
+    title: "&8Titles"
+    titles-item:
+      name: "&6My titles"
+      lore:
+        - "&7View and select your titles"
+        - ""
+        - "&eClick to open"
+    custom-item:
+      name: "&dCustom title"
+      lore:
+        - ""
+        - "&dText and color"
+        - "&7Up to {max} characters: Russian and English"
+        - "&7letters, digits and emoji."
+        - "&7Gradient — up to three colors."
+        - ""
+        - "&dTalons"
+        - "&7Cost: &f{cost} talon"
+        - "&7Your balance: &f{balance}"
+        - ""
+        - "&dLeft click &7· create your title"
+  titles:
+    title: "&8My titles &7({page}/{pages})"
+    title-item:
+      lore-owned:
+        - ""
+        - "&7Status: &aAvailable"
+        - "&eClick to equip"
+      lore-equipped:
+        - ""
+        - "&7Status: &aEquipped"
+        - "&eClick to remove"
+      lore-locked:
+        - ""
+        - "&7Status: &cUnavailable"
+    prev-item:
+      name: "&ePrevious &7({page}/{pages})"
+    next-item:
+      name: "&eNext &7({page}/{pages})"
+    back-item:
+      name: "&cBack to menu"
+    remove-item:
+      name: "&cRemove title"
+      lore:
+        - "&7Removes the equipped title"
+  custom-dialog:
+    title: "&dCustom title"
+    body:
+      - "&fUp to {max} characters: Russian and English letters, digits, spaces and emoji. For a gradient, enter two or three colors in #RRGGBB format."
+      - "&dCost: {cost} talon. You have: {balance}"
+    text-label: "Title text"
+    color1-label: "First color"
+    color2-label: "Second color · optional"
+    color3-label: "Third color · optional"
+    smallcaps-label: "Small caps"
+    confirm-button: "&aCreate"
+    cancel-button: "&cCancel"

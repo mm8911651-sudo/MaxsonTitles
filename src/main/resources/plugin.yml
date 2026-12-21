@@ -1,0 +1,22 @@
+name: MaxsonTitles
+version: 1.0.0
+main: maxson.maxsonTitles.MaxsonTitles
+api-version: '1.21'
+author: maxson10
+description: Система титулов с личными титулами за талоны и интеграцией с LuckPerms
+depend: [LuckPerms]
+commands:
+  mtitles:
+    description: Система титулов
+    aliases: [titles]
+    usage: /mtitles help
+permissions:
+  mtitles.menu:
+    description: Открывать меню титулов
+    default: true
+  mtitles.custom:
+    description: Создавать личный титул за талон
+    default: true
+  mtitles.admin:
+    description: Админ-команды MaxsonTitles
+    default: op
